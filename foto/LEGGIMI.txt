@@ -1,0 +1,4 @@
+Metti qui le foto con questi nomi:
+1.jpg  4.jpg  8.jpg  10.jpg  11.jpg  15.jpg  16.jpg  18.jpg  21a.jpg  21b.jpg  23.jpg
+Video di Bruna (giorno 6): 6.mp4, corto e sotto i 20 MB.
+Se una foto e' .png o .jpeg, cambia l'estensione in contenuti.js.
