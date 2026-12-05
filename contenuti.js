@@ -7,7 +7,7 @@ const D={
 3:{t:'Sorpresa',txt:'Prova a vedere cosa c\'è nel tuo comodino.'},
 4:{t:'Ricordo',txt:'La nostra prima vacanza insieme.',f:['4.JPG']},
 5:{t:'Buono',txt:'Hai vinto un buono per un massaggio ai piedi. Da riscuotere quando vuoi.'},
-6:{t:'Ricordo',txt:'Ti ricordi quando Bruna è andata al mare?',v:'6.mp4'},
+6:{t:'Ricordo',txt:'Ti ricordi quando Bruna è andata al mare?',v:'6.mov'},
 7:{t:'Motivo',txt:'Per tutti i progetti che facciamo insieme, anche quelli irrealizzabili, che sono i miei preferiti.'},
 8:{t:'Ricordo',txt:'Ti ricordi Firenze?',f:['8.JPG']},
 9:{t:'Buono',txt:'Hai vinto una cena sporcacciata: sushi, McDonald\'s o quello che vuoi. Scegli tu!'},
