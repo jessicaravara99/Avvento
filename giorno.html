@@ -8,9 +8,10 @@ if(!(d>=1&&d<=24))location.replace('index.html');
 else{document.getElementById('n').textContent=d;document.getElementById('dt').textContent=d+' dicembre';
 if(!aperto(d))E.innerHTML='<div class="card"><div class="grande">🎁</div><p class="testo">Ehi, ti vedo! 👀<br>Questa sorpresa si apre il '+d+' dicembre.</p><p class="conto">'+mancano(d)+'</p></div>';
 else{const c=D[d],img=a=>(a||[]).map(f=>'<img class="foto" src="foto/'+f+'" alt="" onerror="this.style.display=\'none\'">').join('');
-let h='<div class="card"><span class="badge">'+(ICONE[c.t]||'🎄')+' '+c.t+'</span><p class="testo">'+c.txt+'</p>'+img(c.f);
+let h='<div class="card"><span class="badge">'+(ICONE[c.t]||'🎄')+' '+(ETICHETTE[c.t]||c.t)+'</span><p class="testo">'+c.txt+'</p>'+img(c.f);
 if(c.v)h+='<video class="foto" src="foto/'+c.v+'" controls playsinline preload="metadata"></video>';
 if(c.s){h+='<p class="canzone">🎵 '+c.s[0]+'</p>';if(c.s[1])h+='<a class="btn" href="'+c.s[1]+'" target="_blank" rel="noopener">Ascolta ▶</a>'}
+if(c.a)h+='<audio class="foto" src="foto/'+c.a+'" controls preload="metadata"></audio>';
 if(c.r)h+='<button class="btn" id="sv">Continua… 👀</button><div id="rv" class="nascosto"><p class="testo" style="margin-top:14px">'+c.r.txt+'</p>'+img(c.r.f)+'</div>';
 E.innerHTML=h+'</div>';
 const b=document.getElementById('sv');if(b)b.onclick=()=>{document.getElementById('rv').classList.remove('nascosto');b.remove()}}}
